@@ -1,7 +1,7 @@
 // hud_themes.js - Theme selector metadata and active theme resolution for KBAlPLTE
 // Replaces 'eco' with 'alpina2.0'.
 
-export const HUD_THEMES = [
+const HUD_THEMES = [
   { key: "alpina2.0", label: "Alpina 2.0", layout: "alpina2.0.json" },
   { key: "apex", label: "Apex", layout: "apex.json" },
   { key: "hybrid", label: "Hybrid", layout: "hybrid.json" },
@@ -12,7 +12,7 @@ export const HUD_THEMES = [
   { key: "track", label: "Track", layout: "track.json" },
 ];
 
-export function resolveThemeKey(selectedKey) {
+function resolveThemeKey(selectedKey) {
   if (!selectedKey) return "alpina2.0";
   if (selectedKey === "eco") return "alpina2.0";
   return selectedKey;
