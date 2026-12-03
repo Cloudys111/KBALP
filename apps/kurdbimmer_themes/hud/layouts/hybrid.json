@@ -150,22 +150,10 @@
       "y": 545,
       "w": 200,
       "h": 30,
-      "text": "WATER {{coolant}}°",
+      "text": "WATER {{coolant}}\u00b0",
       "font": "r_label",
       "color": "dim",
       "align": "left"
-    },
-    {
-      "id": "badgemark",
-      "type": "badgemark",
-      "z": 5,
-      "x": 810,
-      "y": 56,
-      "w": 300,
-      "h": 60,
-      "font": "badge",
-      "color": "dim",
-      "align": "center"
     },
     {
       "id": "strip_cover_l",
@@ -274,6 +262,18 @@
       "color": "dim",
       "align": "left",
       "stripRow": "r"
+    },
+    {
+      "id": "badgemark",
+      "type": "badgemark",
+      "x": 810,
+      "y": 420,
+      "w": 300,
+      "h": 60,
+      "align": "center",
+      "font": "badge",
+      "colour": "dim",
+      "toggle": "!mapUp"
     }
   ]
 }
